@@ -7,6 +7,7 @@ export const BRAND = {
   repoUrl: "https://github.com/riadh-mnasri/codex-academy",
   progressKey: "codex-academy-progress-v1",
   agentLabel: "Codex",
+  pwa: { shortName: "Codex Academy", background: "#f5f5f1", backgroundDark: "#0c0f0e" },
   diagram: { bg1: "#101614", bg2: "#1d3a30", core1: "#6ee7b0", core2: "#127a55", call: "#7fb6ff", result: "#e0a43a", memory: "#f08a4b", callText: "#b9d6ff", resultText: "#f3d391", toolBg: "#2a2410", memoryBg: "#3a1f10", memoryText: "#ffc49b", toolSample: "run_tests()" },
   og: { background: "linear-gradient(135deg, #101412 0%, #1d3a30 100%)", dots: ["#3fcf8e", "#e0a43a", "#7fb6ff"], highlight: "#3fcf8e" },
   fr: {
