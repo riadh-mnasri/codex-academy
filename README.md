@@ -27,7 +27,7 @@ Aux développeurs et tech leads qui veulent utiliser Codex au quotidien puis le 
 
 Chaque module contient une leçon, un quiz de 6 questions expliquées, des exercices corrigés et une fiche mémo. S'y ajoutent deux projets guidés (équiper une équipe, intégrer Codex à la CI et à la revue), un examen final et un glossaire de 20 termes.
 
-Les faits (commandes, options, clés de configuration, modèles) ont été vérifiés dans la [documentation officielle de Codex](https://learn.chatgpt.com/codex/cli) en décembre 2026. Codex évolue vite : chaque leçon renvoie vers la page officielle à consulter avant une décision.
+Les faits (commandes, options, clés de configuration, modèles) ont été vérifiés dans la [documentation officielle de Codex](https://learn.chatgpt.com/codex/cli) en décembre 2026. Codex évolue vite : vérifiez la documentation officielle avant une décision qui engage l'équipe ou un budget.
 
 ## Lancer le site en local
 

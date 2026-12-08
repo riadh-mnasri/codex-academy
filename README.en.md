@@ -27,7 +27,7 @@ Developers and tech leads who want to use Codex every day, then roll it out to a
 
 Each module has a lesson, a 6-question explained quiz, exercises with solutions and a cheat sheet. On top of that: two guided projects (roll Codex out to a team, wire it into CI and code review), a final exam and a 20-term glossary.
 
-Facts (commands, options, configuration keys, models) were checked against the [official Codex documentation](https://learn.chatgpt.com/codex/cli) in December 2026. Codex changes fast: each lesson links to the official page to check before a decision.
+Facts (commands, options, configuration keys, models) were checked against the [official Codex documentation](https://learn.chatgpt.com/codex/cli) in December 2026. Codex changes fast: check the official documentation before a decision that commits the team or a budget.
 
 ## Run locally
 
