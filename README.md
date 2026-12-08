@@ -2,7 +2,7 @@
 
 Formation pratique et bilingue (français, anglais) pour travailler avec **Codex**, l'agent de code d'OpenAI : leçons illustrées, quiz expliqués, examen final, exercices corrigés, projets guidés, fiches mémo et glossaire. Progression enregistrée dans le navigateur, sans compte.
 
-**Site en ligne : [codex-academy.vercel.app](https://codex-academy.vercel.app)**
+**Site en ligne : [codex-academy-umber.vercel.app](https://codex-academy-umber.vercel.app)**
 
 [English version](README.en.md)
 

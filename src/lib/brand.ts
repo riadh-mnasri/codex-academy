@@ -3,7 +3,7 @@
 // base can serve another course by changing this file, the palette and content/.
 export const BRAND = {
   slug: "codex-academy",
-  siteUrl: "https://codex-academy.vercel.app",
+  siteUrl: "https://codex-academy-umber.vercel.app",
   repoUrl: "https://github.com/riadh-mnasri/codex-academy",
   progressKey: "codex-academy-progress-v1",
   agentLabel: "Codex",

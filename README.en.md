@@ -2,7 +2,7 @@
 
 A hands-on, bilingual (French, English) course for working with **Codex**, OpenAI's coding agent: illustrated lessons, explained quizzes, a final exam, exercises with solutions, guided projects, cheat sheets and a glossary. Progress is stored in the browser, no account needed.
 
-**Live site: [codex-academy.vercel.app](https://codex-academy.vercel.app)**
+**Live site: [codex-academy-umber.vercel.app](https://codex-academy-umber.vercel.app)**
 
 [Version française](README.md)
 
