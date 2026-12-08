@@ -1,0 +1,74 @@
+[
+ {
+  "question": "What does a cloud environment combine?",
+  "options": [
+   "A model and a prompt",
+   "Repos, install script, internet access, secrets",
+   "Only secrets",
+   "A remote IDE"
+  ],
+  "answer": 1,
+  "explanation": "These are the four settings of an environment.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which repo host is not supported?",
+  "options": [
+   "GitHub",
+   "GitLab.com",
+   "GitHub Enterprise Server",
+   "None"
+  ],
+  "answer": 2,
+  "explanation": "GitHub Enterprise Server is not supported by Codex cloud.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "How do you delegate a cloud task from the terminal?",
+  "options": [
+   "codex --cloud \"task\"",
+   "codex push",
+   "codex remote",
+   "/cloud-run"
+  ],
+  "answer": 0,
+  "explanation": "codex --cloud shipped with version 0.174.0.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which issues does the GitHub review flag?",
+  "options": [
+   "All, including style",
+   "Only P0 and P1",
+   "Only typos",
+   "None, it summarizes"
+  ],
+  "answer": 1,
+  "explanation": "It focuses on serious issues.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Where do you write rules specific to your review?",
+  "options": [
+   "In the PR title",
+   "In ## Code Review Rules in AGENTS.md",
+   "In config.toml",
+   "In a ticket"
+  ],
+  "answer": 1,
+  "explanation": "That section steers @codex review.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which command applies a task's diff locally?",
+  "options": [
+   "codex apply",
+   "codex merge",
+   "git codex",
+   "/apply-cloud"
+  ],
+  "answer": 0,
+  "explanation": "codex apply (alias a) applies the diff.",
+  "difficulty": "medium"
+ }
+]

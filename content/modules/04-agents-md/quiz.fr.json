@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Où Codex cherche-t-il le fichier global ?",
+  "options": [
+   "/etc/codex",
+   "~/.codex (ou CODEX_HOME)",
+   "Le dossier Documents",
+   "Nulle part"
+  ],
+  "answer": 1,
+  "explanation": "Le fichier global vit dans le dossier home de Codex.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Deux AGENTS.md se contredisent : racine et services/paiement. Vous travaillez dans services/paiement. Lequel l'emporte ?",
+  "options": [
+   "Celui de la racine",
+   "Celui de services/paiement",
+   "Aucun",
+   "Codex demande"
+  ],
+  "answer": 1,
+  "explanation": "Les fichiers sont concaténés de la racine au dossier courant, le plus proche en dernier.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Que fait AGENTS.override.md ?",
+  "options": [
+   "Il est ignoré",
+   "Il remplace l'AGENTS.md du même dossier",
+   "Il s'ajoute après tous les autres",
+   "Il désactive AGENTS.md partout"
+  ],
+  "answer": 1,
+  "explanation": "Dans chaque dossier, un seul fichier est pris, et l'override passe en premier.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quelle est la taille maximale lue par défaut ?",
+  "options": [
+   "4 Kio",
+   "32 Kio",
+   "1 Mio",
+   "Illimitée"
+  ],
+  "answer": 1,
+  "explanation": "project_doc_max_bytes vaut 32 Kio par défaut.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quelle section la revue GitHub de Codex suit-elle ?",
+  "options": [
+   "## Review",
+   "## Code Review Rules",
+   "## Lint",
+   "## PR"
+  ],
+  "answer": 1,
+  "explanation": "Une section ## Code Review Rules dans AGENTS.md guide @codex review.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Quelle consigne est la plus utile ?",
+  "options": [
+   "Écris du code propre",
+   "Lance les tests",
+   "Avant de rendre la main : npm run lint && npm test",
+   "Sois prudent"
+  ],
+  "answer": 2,
+  "explanation": "Une commande exacte et vérifiable vaut mieux qu'un conseil vague.",
+  "difficulty": "easy"
+ }
+]

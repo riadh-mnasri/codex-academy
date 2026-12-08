@@ -1,0 +1,74 @@
+[
+ {
+  "question": "What sets a coding agent apart from plain completion?",
+  "options": [
+   "It types faster",
+   "It chains actions and uses their results to correct its course",
+   "It needs no model",
+   "It works without the repo"
+  ],
+  "answer": 1,
+  "explanation": "The agent reads, acts, observes the result (tests, errors) and repeats until the goal.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "How do you switch models in the CLI during a session?",
+  "options": [
+   "/model",
+   "/switch",
+   "codex models",
+   "--engine"
+  ],
+  "answer": 0,
+  "explanation": "The /model slash command changes the model and reasoning effort; at launch, use --model or -m.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "With an API key instead of a ChatGPT sign-in, what do you lose?",
+  "options": [
+   "The CLI",
+   "The IDE extension",
+   "Cloud features such as GitHub review",
+   "The SDK"
+  ],
+  "answer": 2,
+  "explanation": "The CLI, SDK and IDE work with an API key; cloud features require a ChatGPT plan.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "When should you raise reasoning effort?",
+  "options": [
+   "Always, it is free",
+   "For a subtle bug or a refactor",
+   "To make up for a vague request",
+   "Never"
+  ],
+  "answer": 1,
+  "explanation": "More effort helps on hard tasks but costs time and usage; a vague request is fixed by clarifying it.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Where do you ask for a PR review with @codex review?",
+  "options": [
+   "The terminal",
+   "GitHub",
+   "Slack only",
+   "The mobile app"
+  ],
+  "answer": 1,
+  "explanation": "You comment @codex review on a GitHub pull request.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What happens when a model leaves the picker?",
+  "options": [
+   "Tasks fail for good",
+   "Threads switch to a newer model",
+   "You must reinstall Codex",
+   "Nothing, it stays available everywhere"
+  ],
+  "answer": 1,
+  "explanation": "Example: GPT-5.6 Sol and Terra retired on December 2, 2026, with an automatic switch from December 23.",
+  "difficulty": "hard"
+ }
+]

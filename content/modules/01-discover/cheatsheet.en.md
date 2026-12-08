@@ -1,0 +1,7 @@
+- **Codex** = coding agent: reads, edits, runs, observes, repeats.
+- **Surfaces**: CLI `codex`, IDE extension (VS Code, Cursor, Windsurf), ChatGPT app, cloud, GitHub (`@codex review`).
+- **Models** in late 2026: `gpt-6.2-sol`, `gpt-6.2-astra`, `gpt-6.1-sol`, `gpt-6.1-terra`, `gpt-6-astra`, `gpt-6-luna`.
+- **Switch**: `/model` in session, `-m` at launch.
+- **Effort**: `low` to `ultra` depending on the model; raise it for hard tasks, not for a vague request.
+- **Plans**: included in ChatGPT; API key = CLI, SDK, IDE without cloud features.
+- **Good task**: file, symptom, method, check command, limits.

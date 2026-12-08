@@ -1,0 +1,8 @@
+- **Global** : `~/.codex/AGENTS.override.md` sinon `~/.codex/AGENTS.md`.
+- **Projet** : de la racine au dossier courant, un fichier par dossier (override, AGENTS.md, puis noms de repli).
+- **Ordre** : concaténation, le plus proche en dernier gagne ; fichiers vides ignorés.
+- **Taille** : `project_doc_max_bytes` = 32 Kio par défaut.
+- **Repli** : `project_doc_fallback_filenames = ["TEAM_GUIDE.md"]`.
+- **Contenu** : commandes exactes, conventions vérifiables, interdits.
+- **Revue** : section `## Code Review Rules`.
+- **Démarrer** : `/init`, puis couper le vague.

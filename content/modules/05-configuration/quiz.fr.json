@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Où se trouve la configuration utilisateur ?",
+  "options": [
+   "~/.config/codex.json",
+   "~/.codex/config.toml",
+   ".env",
+   "package.json"
+  ],
+  "answer": 1,
+  "explanation": "~/.codex/config.toml, ou le dossier pointé par CODEX_HOME.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quand le .codex/config.toml d'un dépôt est-il chargé ?",
+  "options": [
+   "Toujours",
+   "Seulement si le projet est de confiance",
+   "Jamais",
+   "Seulement en CI"
+  ],
+  "answer": 1,
+  "explanation": "La confiance empêche un dépôt inconnu d'élargir vos permissions.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Comment choisir un profil au lancement ?",
+  "options": [
+   "--profile ou -p",
+   "--mode",
+   "/profile",
+   "-P"
+  ],
+  "answer": 0,
+  "explanation": "--profile (-p) sélectionne un profil.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que fait -c model_reasoning_effort=high ?",
+  "options": [
+   "Change la config pour toujours",
+   "Surcharge la clé pour la session",
+   "Crée un profil",
+   "Rien"
+  ],
+  "answer": 1,
+  "explanation": "-c clé=valeur surcharge une clé le temps de la session.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quel ordre de priorité ?",
+  "options": [
+   "config.toml > profil > ligne de commande",
+   "Ligne de commande > profil > config.toml",
+   "Profil > config.toml > ligne de commande",
+   "Tout est fusionné sans ordre"
+  ],
+  "answer": 1,
+  "explanation": "La ligne de commande l'emporte, puis le profil, puis config.toml.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Peut-on combiner default_permissions et sandbox_mode ?",
+  "options": [
+   "Oui",
+   "Non, c'est l'un ou l'autre",
+   "Seulement en read-only",
+   "Seulement dans un profil"
+  ],
+  "answer": 1,
+  "explanation": "La documentation demande de ne pas les combiner.",
+  "difficulty": "hard"
+ }
+]

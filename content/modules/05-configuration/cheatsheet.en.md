@@ -1,0 +1,7 @@
+- **User**: `~/.codex/config.toml` (`CODEX_HOME`).
+- **Project**: `.codex/config.toml`, loaded only if the project is trusted.
+- **Keys**: `model`, `model_reasoning_effort`, `approval_policy`, `sandbox_mode`, `[sandbox_workspace_write]`.
+- **Profiles**: `codex -p name`; ignored in project config.
+- **Session**: `-c key=value`, `-m`, `-s`, `-a`, `-C folder`.
+- **Precedence**: command line > profile > config.toml.
+- **Check**: `/status`.

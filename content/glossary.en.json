@@ -1,0 +1,102 @@
+[
+ {
+  "term": "Coding agent",
+  "definition": "Program that reads a repo, edits files and runs commands in a loop until a goal is reached.",
+  "module": "discover"
+ },
+ {
+  "term": "Reasoning effort",
+  "definition": "How long the model thinks before acting, from low to ultra depending on the model.",
+  "module": "discover"
+ },
+ {
+  "term": "Codex CLI",
+  "definition": "Codex's command-line interface, started with the codex command.",
+  "module": "install"
+ },
+ {
+  "term": "Slash command",
+  "definition": "Command typed in a session, such as /init, /status, /model or /review.",
+  "module": "install"
+ },
+ {
+  "term": "Sandbox",
+  "definition": "Technical limit on what commands can touch: read-only, workspace-write or danger-full-access.",
+  "module": "sandbox-approvals"
+ },
+ {
+  "term": "Approval policy",
+  "definition": "Rule that decides when Codex asks before acting: on-request or never.",
+  "module": "sandbox-approvals"
+ },
+ {
+  "term": "--yolo",
+  "definition": "Alias of --dangerously-bypass-approvals-and-sandbox: no sandbox and no approvals, for disposable environments only.",
+  "module": "sandbox-approvals"
+ },
+ {
+  "term": "AGENTS.md",
+  "definition": "Repo instruction file Codex reads every session, from the root to the current folder.",
+  "module": "agents-md"
+ },
+ {
+  "term": "AGENTS.override.md",
+  "definition": "File that replaces the AGENTS.md in the same folder.",
+  "module": "agents-md"
+ },
+ {
+  "term": "project_doc_max_bytes",
+  "definition": "Maximum size of the assembled instructions, 32 KiB by default.",
+  "module": "agents-md"
+ },
+ {
+  "term": "config.toml",
+  "definition": "Codex configuration file, in ~/.codex or in .codex/ of a trusted project.",
+  "module": "configuration"
+ },
+ {
+  "term": "Profile",
+  "definition": "Named set of settings picked at launch with --profile.",
+  "module": "configuration"
+ },
+ {
+  "term": "Trusted project",
+  "definition": "Project whose local configuration Codex agrees to load.",
+  "module": "configuration"
+ },
+ {
+  "term": "MCP",
+  "definition": "Model Context Protocol: open standard to expose tools to agents.",
+  "module": "mcp-tools"
+ },
+ {
+  "term": "MCP server",
+  "definition": "Program that exposes tools over MCP, declared in an [mcp_servers.<id>] table.",
+  "module": "mcp-tools"
+ },
+ {
+  "term": "Prompt injection",
+  "definition": "Malicious text hidden in data (ticket, web page) that tries to hijack the agent.",
+  "module": "mcp-tools"
+ },
+ {
+  "term": "codex exec",
+  "definition": "Non-interactive mode: runs a task and exits, for scripts and CI.",
+  "module": "automation"
+ },
+ {
+  "term": "Codex SDK",
+  "definition": "The @openai/codex-sdk and openai-codex libraries to drive Codex from code.",
+  "module": "automation"
+ },
+ {
+  "term": "Cloud environment",
+  "definition": "Remote setup: repos, install script, internet access and secrets.",
+  "module": "cloud-review"
+ },
+ {
+  "term": "@codex review",
+  "definition": "GitHub comment asking Codex to review a pull request.",
+  "module": "cloud-review"
+ }
+]

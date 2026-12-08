@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Quel réglage décide de ce que les commandes peuvent physiquement toucher ?",
+  "options": [
+   "La politique d'approbation",
+   "Le sandbox",
+   "Le modèle",
+   "AGENTS.md"
+  ],
+  "answer": 1,
+  "explanation": "Le sandbox fixe les limites techniques ; l'approbation décide quand Codex demande.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quel est le bon défaut pour travailler au quotidien ?",
+  "options": [
+   "read-only + never",
+   "workspace-write + on-request",
+   "danger-full-access + never",
+   "--yolo"
+  ],
+  "answer": 1,
+  "explanation": "Codex modifie et teste dans le projet, et demande pour en sortir.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "En workspace-write, le réseau est-il ouvert ?",
+  "options": [
+   "Oui, toujours",
+   "Non par défaut ; network_access = true l'ouvre",
+   "Seulement pour npm",
+   "Seulement en read-only"
+  ],
+  "answer": 1,
+  "explanation": "network_access se règle dans [sandbox_workspace_write].",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Que fait --yolo ?",
+  "options": [
+   "Active un modèle plus rapide",
+   "Supprime sandbox et approbations",
+   "Passe en lecture seule",
+   "Lance une revue"
+  ],
+  "answer": 1,
+  "explanation": "C'est l'alias de --dangerously-bypass-approvals-and-sandbox.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quelle valeur d'approbation est dépréciée ?",
+  "options": [
+   "on-request",
+   "never",
+   "on-failure",
+   "granular"
+  ],
+  "answer": 2,
+  "explanation": "on-failure est dépréciée et untrusted n'est plus supportée.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "En CI, quelle combinaison pour un simple rapport ?",
+  "options": [
+   "-a never -s read-only",
+   "-a on-request -s danger-full-access",
+   "--yolo",
+   "-a never -s danger-full-access"
+  ],
+  "answer": 0,
+  "explanation": "Personne pour approuver, et un rapport n'a besoin que de lire.",
+  "difficulty": "medium"
+ }
+]

@@ -1,0 +1,6 @@
+- **Non interactif** : `codex exec "tâche"` (alias `e`) ; mêmes options `-m -s -a -p -c -C`.
+- **Reprendre** : `codex exec resume`, `fork` ; `--remote <ADRESSE>` depuis 0.171.0.
+- **CI** : `-a never`, sandbox minimal, runner jetable, secrets de CI, PR relue.
+- **SDK TS** : `@openai/codex-sdk`, `new Codex()`, `startThread()`, `run()`, `finalResponse`.
+- **SDK Python** : `openai-codex`, `thread_start()`, `final_response`, `AsyncCodex`.
+- **Contrat** : format de sortie imposé, échec explicite.

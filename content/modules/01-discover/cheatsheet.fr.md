@@ -1,0 +1,7 @@
+- **Codex** = agent de code : il lit, modifie, exécute, observe, recommence.
+- **Surfaces** : CLI `codex`, extension IDE (VS Code, Cursor, Windsurf), application ChatGPT, cloud, GitHub (`@codex review`).
+- **Modèles** fin 2026 : `gpt-6.2-sol`, `gpt-6.2-astra`, `gpt-6.1-sol`, `gpt-6.1-terra`, `gpt-6-astra`, `gpt-6-luna`.
+- **Changer** : `/model` en session, `-m` au lancement.
+- **Effort** : `low` à `ultra` selon le modèle ; on le monte pour les tâches difficiles, pas pour une consigne floue.
+- **Offres** : inclus dans ChatGPT ; clé API = CLI, SDK, IDE sans fonctions cloud.
+- **Bonne tâche** : fichier, symptôme, méthode, commande de vérification, limites.

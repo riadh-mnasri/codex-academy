@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Quel est l'alias de codex exec ?",
+  "options": [
+   "e",
+   "x",
+   "run",
+   "do"
+  ],
+  "answer": 0,
+  "explanation": "codex e est l'alias de codex exec.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "En CI, quelle politique d'approbation ?",
+  "options": [
+   "on-request",
+   "never",
+   "on-failure",
+   "granular"
+  ],
+  "answer": 1,
+  "explanation": "Personne ne peut approuver dans une CI.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que doit faire un job qui corrige du code ?",
+  "options": [
+   "Pousser directement sur main",
+   "Ouvrir une PR relue par un humain",
+   "Désactiver les tests",
+   "Utiliser --yolo sur un runner partagé"
+  ],
+  "answer": 1,
+  "explanation": "L'agent propose, l'humain valide avant fusion.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quel paquet npm pour le SDK TypeScript ?",
+  "options": [
+   "@openai/codex",
+   "@openai/codex-sdk",
+   "codex-js",
+   "openai-agents"
+  ],
+  "answer": 1,
+  "explanation": "@openai/codex-sdk ; le CLI est @openai/codex.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quelle propriété contient la réponse finale en TypeScript ?",
+  "options": [
+   "output",
+   "finalResponse",
+   "text",
+   "answer"
+  ],
+  "answer": 1,
+  "explanation": "thread.run() renvoie un résultat avec finalResponse.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Où stocker les identifiants utilisés par la CI ?",
+  "options": [
+   "Dans le dépôt",
+   "Dans AGENTS.md",
+   "Dans le message de commit",
+   "Dans les secrets de la CI"
+  ],
+  "answer": 3,
+  "explanation": "Jamais dans le dépôt ni dans un fichier versionné.",
+  "difficulty": "easy"
+ }
+]

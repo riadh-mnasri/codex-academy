@@ -1,0 +1,8 @@
+- **MCP** : standard ouvert, un serveur sert tous les clients compatibles.
+- **stdio** : `[mcp_servers.id] command`, `args`, `env`.
+- **HTTP** : `url`, `bearer_token_env_var`.
+- **Délais** : `startup_timeout_sec` 10 s, `tool_timeout_sec` 60 s.
+- **Filtrer** : `enabled_tools`, `disabled_tools` ; `enabled = false`.
+- **Gérer** : `codex mcp`.
+- **Sécurité** : serveurs de confiance, version figée, lecture d'abord, approbations actives.
+- **Intégrés** : `--search`, `--image`.

@@ -1,0 +1,8 @@
+- **Sandbox** (`-s`): `read-only`, `workspace-write`, `danger-full-access`.
+- **Approval** (`-a`): `on-request`, `never`; `granular` in config.toml; `untrusted` unsupported, `on-failure` deprecated.
+- **Recommended default**: `workspace-write` + `on-request`.
+- **Network**: off in workspace-write; `[sandbox_workspace_write] network_access = true`.
+- **Extra folders**: `writable_roots`, `--add-dir`.
+- **Shortcuts**: `--approve-for-me`; `--yolo` = no guardrails, disposable environments only.
+- **CI**: `-a never` + the narrowest possible sandbox.
+- **Check**: `/status`, change with `/permissions`.

@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Quelle commande installe le CLI avec npm ?",
+  "options": [
+   "npm install -g codex-cli",
+   "npm install -g @openai/codex",
+   "npx codex init",
+   "npm i openai"
+  ],
+  "answer": 1,
+  "explanation": "Le paquet officiel est @openai/codex.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Comment vérifier avec quel compte le CLI est connecté ?",
+  "options": [
+   "codex whoami",
+   "codex login status",
+   "/account",
+   "codex auth"
+  ],
+  "answer": 1,
+  "explanation": "codex login status indique l'état de la connexion.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que fait /init ?",
+  "options": [
+   "Réinitialise la session",
+   "Crée un AGENTS.md de départ",
+   "Installe les dépendances",
+   "Ouvre l'IDE"
+  ],
+  "answer": 1,
+  "explanation": "/init analyse le dépôt et propose un AGENTS.md initial.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Comment reprendre la dernière session ?",
+  "options": [
+   "codex --continue",
+   "codex resume --last",
+   "/back",
+   "codex history"
+  ],
+  "answer": 1,
+  "explanation": "codex resume --last reprend la session la plus récente.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Où ne faut-il jamais mettre une clé API ?",
+  "options": [
+   "Dans un gestionnaire de secrets",
+   "Dans une variable d'environnement hors du projet",
+   "Dans un fichier du dépôt",
+   "Nulle part, on ne s'en sert pas"
+  ],
+  "answer": 2,
+  "explanation": "Un fichier du dépôt finit souvent dans l'historique git, puis sur GitHub.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quelle option joint une capture d'écran à la demande ?",
+  "options": [
+   "--attach",
+   "--image ou -i",
+   "--file",
+   "--screenshot"
+  ],
+  "answer": 1,
+  "explanation": "--image (-i) joint une image au prompt.",
+  "difficulty": "medium"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Which setting decides what commands can physically touch?",
+  "options": [
+   "The approval policy",
+   "The sandbox",
+   "The model",
+   "AGENTS.md"
+  ],
+  "answer": 1,
+  "explanation": "The sandbox sets the technical limits; approvals decide when Codex asks.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What is the right default for daily work?",
+  "options": [
+   "read-only + never",
+   "workspace-write + on-request",
+   "danger-full-access + never",
+   "--yolo"
+  ],
+  "answer": 1,
+  "explanation": "Codex edits and tests in the project, and asks to go beyond.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Is the network open in workspace-write?",
+  "options": [
+   "Yes, always",
+   "No by default; network_access = true opens it",
+   "Only for npm",
+   "Only in read-only"
+  ],
+  "answer": 1,
+  "explanation": "network_access is set in [sandbox_workspace_write].",
+  "difficulty": "medium"
+ },
+ {
+  "question": "What does --yolo do?",
+  "options": [
+   "Enables a faster model",
+   "Removes sandbox and approvals",
+   "Switches to read-only",
+   "Starts a review"
+  ],
+  "answer": 1,
+  "explanation": "It is the alias of --dangerously-bypass-approvals-and-sandbox.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which approval value is deprecated?",
+  "options": [
+   "on-request",
+   "never",
+   "on-failure",
+   "granular"
+  ],
+  "answer": 2,
+  "explanation": "on-failure is deprecated and untrusted is no longer supported.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "In CI, which combination for a simple report?",
+  "options": [
+   "-a never -s read-only",
+   "-a on-request -s danger-full-access",
+   "--yolo",
+   "-a never -s danger-full-access"
+  ],
+  "answer": 0,
+  "explanation": "Nobody can approve, and a report only needs to read.",
+  "difficulty": "medium"
+ }
+]

@@ -1,0 +1,7 @@
+- **Environnement** : dépôts (GitHub, GitLab.com ; pas GHES), script d'installation, internet complet ou restreint, secrets.
+- **Déléguer** : application ou web (Work in > Cloud), mobile, `codex --cloud "tâche"` (0.174.0).
+- **Suivre** : `codex cloud list`, `codex resume --cloud`, `codex apply`.
+- **Revue PR** : `@codex review` ; `@codex security review` ; seulement P0 et P1.
+- **Automatique** : réglages de revue de Codex, droits push ou admin.
+- **Règles** : `## Code Review Rules` dans AGENTS.md.
+- **Local** : `/review` ou `codex review` avant la PR.

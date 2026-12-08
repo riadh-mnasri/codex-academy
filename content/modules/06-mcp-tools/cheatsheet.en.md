@@ -1,0 +1,8 @@
+- **MCP**: open standard, one server serves every compatible client.
+- **stdio**: `[mcp_servers.id] command`, `args`, `env`.
+- **HTTP**: `url`, `bearer_token_env_var`.
+- **Timeouts**: `startup_timeout_sec` 10 s, `tool_timeout_sec` 60 s.
+- **Filter**: `enabled_tools`, `disabled_tools`; `enabled = false`.
+- **Manage**: `codex mcp`.
+- **Security**: trusted servers, pinned version, read first, approvals on.
+- **Built-in**: `--search`, `--image`.

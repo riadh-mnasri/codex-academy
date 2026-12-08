@@ -1,0 +1,8 @@
+- **Global**: `~/.codex/AGENTS.override.md` else `~/.codex/AGENTS.md`.
+- **Project**: root to current folder, one file per folder (override, AGENTS.md, then fallback names).
+- **Order**: concatenated, closest last wins; empty files skipped.
+- **Size**: `project_doc_max_bytes` = 32 KiB by default.
+- **Fallback**: `project_doc_fallback_filenames = ["TEAM_GUIDE.md"]`.
+- **Content**: exact commands, checkable conventions, don'ts.
+- **Review**: `## Code Review Rules` section.
+- **Start**: `/init`, then cut the vague parts.

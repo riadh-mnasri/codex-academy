@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Qu'est-ce qui distingue un agent de code d'une simple complétion ?",
+  "options": [
+   "Il écrit plus vite",
+   "Il enchaîne des actions et s'appuie sur leurs résultats pour corriger sa trajectoire",
+   "Il n'a pas besoin de modèle",
+   "Il fonctionne sans le dépôt"
+  ],
+  "answer": 1,
+  "explanation": "L'agent lit, agit, observe le résultat (tests, erreurs) et recommence jusqu'à l'objectif.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Comment changer de modèle dans le CLI pendant une session ?",
+  "options": [
+   "/model",
+   "/switch",
+   "codex models",
+   "--engine"
+  ],
+  "answer": 0,
+  "explanation": "La commande slash /model change le modèle et l'effort de raisonnement ; au lancement, on utilise --model ou -m.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Avec une clé API plutôt qu'une connexion ChatGPT, que perdez-vous ?",
+  "options": [
+   "Le CLI",
+   "L'extension IDE",
+   "Les fonctions cloud comme la revue GitHub",
+   "Le SDK"
+  ],
+  "answer": 2,
+  "explanation": "Le CLI, le SDK et l'IDE fonctionnent avec une clé API ; les fonctions cloud demandent une offre ChatGPT.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quand augmenter l'effort de raisonnement ?",
+  "options": [
+   "Toujours, c'est gratuit",
+   "Pour un bug subtil ou une refonte",
+   "Pour compenser une consigne floue",
+   "Jamais"
+  ],
+  "answer": 1,
+  "explanation": "Plus d'effort aide sur les tâches difficiles mais coûte temps et usage ; une consigne floue se corrige en la clarifiant.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Sur quelle surface demande-t-on une revue de PR avec @codex review ?",
+  "options": [
+   "Le terminal",
+   "GitHub",
+   "Slack uniquement",
+   "L'application mobile"
+  ],
+  "answer": 1,
+  "explanation": "On commente @codex review sur une pull request GitHub.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que se passe-t-il quand un modèle est retiré du sélecteur ?",
+  "options": [
+   "Les tâches échouent définitivement",
+   "Les conversations basculent vers un modèle plus récent",
+   "Il faut réinstaller Codex",
+   "Rien, il reste disponible partout"
+  ],
+  "answer": 1,
+  "explanation": "Exemple : GPT-5.6 Sol et Terra sont retirés le 2 décembre 2026, avec bascule automatique à partir du 23 décembre.",
+  "difficulty": "hard"
+ }
+]

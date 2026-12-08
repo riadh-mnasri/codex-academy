@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Where is the user configuration?",
+  "options": [
+   "~/.config/codex.json",
+   "~/.codex/config.toml",
+   ".env",
+   "package.json"
+  ],
+  "answer": 1,
+  "explanation": "~/.codex/config.toml, or the folder CODEX_HOME points to.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "When is a repo's .codex/config.toml loaded?",
+  "options": [
+   "Always",
+   "Only if the project is trusted",
+   "Never",
+   "Only in CI"
+  ],
+  "answer": 1,
+  "explanation": "Trust stops an unknown repo from widening your permissions.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "How do you pick a profile at launch?",
+  "options": [
+   "--profile or -p",
+   "--mode",
+   "/profile",
+   "-P"
+  ],
+  "answer": 0,
+  "explanation": "--profile (-p) selects a profile.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What does -c model_reasoning_effort=high do?",
+  "options": [
+   "Changes the config forever",
+   "Overrides the key for the session",
+   "Creates a profile",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explanation": "-c key=value overrides a key for the session.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "What is the precedence order?",
+  "options": [
+   "config.toml > profile > command line",
+   "Command line > profile > config.toml",
+   "Profile > config.toml > command line",
+   "Everything merges without order"
+  ],
+  "answer": 1,
+  "explanation": "The command line wins, then the profile, then config.toml.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Can you combine default_permissions and sandbox_mode?",
+  "options": [
+   "Yes",
+   "No, it is one or the other",
+   "Only in read-only",
+   "Only in a profile"
+  ],
+  "answer": 1,
+  "explanation": "The docs say not to combine them.",
+  "difficulty": "hard"
+ }
+]

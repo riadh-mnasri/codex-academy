@@ -1,0 +1,74 @@
+[
+ {
+  "question": "What is the alias of codex exec?",
+  "options": [
+   "e",
+   "x",
+   "run",
+   "do"
+  ],
+  "answer": 0,
+  "explanation": "codex e is the alias of codex exec.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "In CI, which approval policy?",
+  "options": [
+   "on-request",
+   "never",
+   "on-failure",
+   "granular"
+  ],
+  "answer": 1,
+  "explanation": "Nobody can approve in CI.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What should a job that fixes code do?",
+  "options": [
+   "Push straight to main",
+   "Open a PR reviewed by a human",
+   "Disable the tests",
+   "Use --yolo on a shared runner"
+  ],
+  "answer": 1,
+  "explanation": "The agent proposes, a human approves before merge.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which npm package for the TypeScript SDK?",
+  "options": [
+   "@openai/codex",
+   "@openai/codex-sdk",
+   "codex-js",
+   "openai-agents"
+  ],
+  "answer": 1,
+  "explanation": "@openai/codex-sdk; the CLI is @openai/codex.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which property holds the final answer in TypeScript?",
+  "options": [
+   "output",
+   "finalResponse",
+   "text",
+   "answer"
+  ],
+  "answer": 1,
+  "explanation": "thread.run() returns a result with finalResponse.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Where do you store the credentials CI uses?",
+  "options": [
+   "In the repo",
+   "In AGENTS.md",
+   "In the commit message",
+   "In CI secrets"
+  ],
+  "answer": 3,
+  "explanation": "Never in the repo or a versioned file.",
+  "difficulty": "easy"
+ }
+]

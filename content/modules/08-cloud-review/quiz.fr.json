@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Qu'est-ce qu'un environnement cloud regroupe ?",
+  "options": [
+   "Un modèle et un prompt",
+   "Dépôts, script d'installation, accès internet, secrets",
+   "Seulement des secrets",
+   "Un IDE distant"
+  ],
+  "answer": 1,
+  "explanation": "Ce sont les quatre réglages d'un environnement.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quel hébergeur de dépôts n'est pas pris en charge ?",
+  "options": [
+   "GitHub",
+   "GitLab.com",
+   "GitHub Enterprise Server",
+   "Aucun"
+  ],
+  "answer": 2,
+  "explanation": "GitHub Enterprise Server n'est pas pris en charge par le cloud de Codex.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Comment déléguer une tâche cloud depuis le terminal ?",
+  "options": [
+   "codex --cloud \"tâche\"",
+   "codex push",
+   "codex remote",
+   "/cloud-run"
+  ],
+  "answer": 0,
+  "explanation": "codex --cloud est arrivé avec la version 0.174.0.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quels problèmes la revue GitHub signale-t-elle ?",
+  "options": [
+   "Tous, y compris le style",
+   "Seulement P0 et P1",
+   "Seulement les fautes de frappe",
+   "Aucun, elle résume"
+  ],
+  "answer": 1,
+  "explanation": "Elle se concentre sur les problèmes graves.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Où écrire les règles propres à votre revue ?",
+  "options": [
+   "Dans le titre de la PR",
+   "Dans ## Code Review Rules d'AGENTS.md",
+   "Dans config.toml",
+   "Dans un ticket"
+  ],
+  "answer": 1,
+  "explanation": "Cette section guide @codex review.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quelle commande applique localement le diff d'une tâche ?",
+  "options": [
+   "codex apply",
+   "codex merge",
+   "git codex",
+   "/apply-cloud"
+  ],
+  "answer": 0,
+  "explanation": "codex apply (alias a) applique le diff.",
+  "difficulty": "medium"
+ }
+]

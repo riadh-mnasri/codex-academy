@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Which command installs the CLI with npm?",
+  "options": [
+   "npm install -g codex-cli",
+   "npm install -g @openai/codex",
+   "npx codex init",
+   "npm i openai"
+  ],
+  "answer": 1,
+  "explanation": "The official package is @openai/codex.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "How do you check which account the CLI uses?",
+  "options": [
+   "codex whoami",
+   "codex login status",
+   "/account",
+   "codex auth"
+  ],
+  "answer": 1,
+  "explanation": "codex login status shows the sign-in state.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What does /init do?",
+  "options": [
+   "Resets the session",
+   "Creates a starter AGENTS.md",
+   "Installs dependencies",
+   "Opens the IDE"
+  ],
+  "answer": 1,
+  "explanation": "/init analyzes the repo and proposes an initial AGENTS.md.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "How do you resume the latest session?",
+  "options": [
+   "codex --continue",
+   "codex resume --last",
+   "/back",
+   "codex history"
+  ],
+  "answer": 1,
+  "explanation": "codex resume --last resumes the most recent session.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Where must an API key never go?",
+  "options": [
+   "In a secrets manager",
+   "In an environment variable outside the project",
+   "In a file in the repo",
+   "Nowhere, it is never used"
+  ],
+  "answer": 2,
+  "explanation": "A repo file often ends up in git history, then on GitHub.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which option attaches a screenshot to the request?",
+  "options": [
+   "--attach",
+   "--image or -i",
+   "--file",
+   "--screenshot"
+  ],
+  "answer": 1,
+  "explanation": "--image (-i) attaches an image to the prompt.",
+  "difficulty": "medium"
+ }
+]

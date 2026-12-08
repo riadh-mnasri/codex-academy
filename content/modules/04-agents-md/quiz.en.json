@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Where does Codex look for the global file?",
+  "options": [
+   "/etc/codex",
+   "~/.codex (or CODEX_HOME)",
+   "The Documents folder",
+   "Nowhere"
+  ],
+  "answer": 1,
+  "explanation": "The global file lives in Codex's home folder.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Two AGENTS.md conflict: root and services/payments. You work in services/payments. Which wins?",
+  "options": [
+   "The root one",
+   "The services/payments one",
+   "Neither",
+   "Codex asks"
+  ],
+  "answer": 1,
+  "explanation": "Files are concatenated from root to current folder, closest last.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "What does AGENTS.override.md do?",
+  "options": [
+   "It is ignored",
+   "It replaces the AGENTS.md in the same folder",
+   "It is appended after all others",
+   "It disables AGENTS.md everywhere"
+  ],
+  "answer": 1,
+  "explanation": "In each folder one file is taken, and the override comes first.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "What is the default maximum size read?",
+  "options": [
+   "4 KiB",
+   "32 KiB",
+   "1 MiB",
+   "Unlimited"
+  ],
+  "answer": 1,
+  "explanation": "project_doc_max_bytes defaults to 32 KiB.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which section does Codex's GitHub review follow?",
+  "options": [
+   "## Review",
+   "## Code Review Rules",
+   "## Lint",
+   "## PR"
+  ],
+  "answer": 1,
+  "explanation": "A ## Code Review Rules section in AGENTS.md guides @codex review.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Which instruction is the most useful?",
+  "options": [
+   "Write clean code",
+   "Run the tests",
+   "Before handing back: npm run lint && npm test",
+   "Be careful"
+  ],
+  "answer": 2,
+  "explanation": "An exact, checkable command beats vague advice.",
+  "difficulty": "easy"
+ }
+]
