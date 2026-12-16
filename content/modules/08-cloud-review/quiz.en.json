@@ -60,15 +60,15 @@
   "difficulty": "easy"
  },
  {
-  "question": "Which command applies a task's diff locally?",
+  "question": "Since CLI 0.175.0, which command runs a Cloud task from a script?",
   "options": [
-   "codex apply",
-   "codex merge",
-   "git codex",
-   "/apply-cloud"
+   "codex exec --cloud",
+   "codex cloud run",
+   "codex apply --cloud",
+   "/cloud-run"
   ],
   "answer": 0,
-  "explanation": "codex apply (alias a) applies the diff.",
+  "explanation": "codex exec --cloud replaces the legacy codex cloud and codex apply commands, removed on December 9, 2026.",
   "difficulty": "medium"
  }
 ]

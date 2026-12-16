@@ -60,15 +60,15 @@
   "difficulty": "easy"
  },
  {
-  "question": "Quelle commande applique localement le diff d'une tâche ?",
+  "question": "Depuis la CLI 0.175.0, quelle commande lance une tâche cloud depuis un script ?",
   "options": [
-   "codex apply",
-   "codex merge",
-   "git codex",
-   "/apply-cloud"
+   "codex exec --cloud",
+   "codex cloud run",
+   "codex apply --cloud",
+   "/cloud-run"
   ],
   "answer": 0,
-  "explanation": "codex apply (alias a) applique le diff.",
+  "explanation": "codex exec --cloud remplace les anciennes commandes codex cloud et codex apply, supprimées le 9 décembre 2026.",
   "difficulty": "medium"
  }
 ]

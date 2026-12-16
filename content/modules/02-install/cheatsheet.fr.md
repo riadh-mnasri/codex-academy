@@ -1,4 +1,4 @@
-- **Installer** : `npm install -g @openai/codex` ou le script officiel (page CLI) ; figer : `@openai/codex@0.174.0`.
+- **Installer** : `npm install -g @openai/codex` ou le script officiel (page CLI) ; figer : `@openai/codex@0.178.0`.
 - **Connexion** : `codex` puis « Sign in with ChatGPT » ; `codex login status` ; `codex logout`.
 - **Lancer** : `codex "tâche"` ; `-i image.png` ; `--search` pour le web.
 - **Slash** : `/init` (AGENTS.md), `/status`, `/permissions`, `/model`, `/review`.

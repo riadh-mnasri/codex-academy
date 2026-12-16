@@ -45,14 +45,14 @@ Toutes partagent la même logique : une tâche, un contexte, des permissions, un
 
 ## Les modèles
 
-Fin 2026, Codex propose notamment `gpt-6.2-sol`, `gpt-6.2-astra`, `gpt-6.1-sol`, `gpt-6.1-terra`, `gpt-6-astra` et `gpt-6-luna`. Sans choix explicite, le client utilise le modèle recommandé. Vous changez de modèle avec `/model` dans le CLI ou `--model` (`-m`) au lancement.
+Fin 2026, Codex propose notamment `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.2-astra`, `gpt-6.1-sol`, `gpt-6.1-terra`, `gpt-6-astra` et `gpt-6-luna`. Sans choix explicite, le client utilise le modèle recommandé. Vous changez de modèle avec `/model` dans le CLI ou `--model` (`-m`) au lancement.
 
 L'**effort de raisonnement** règle le temps que le modèle passe à réfléchir avant d'agir : `low`, `medium`, `high`, `xhigh`, `max`, `ultra`, selon ce que le modèle accepte. Plus d'effort donne de meilleurs résultats sur les tâches difficiles, mais coûte plus de temps et d'usage.
 
 > [!TIP] Règle pratique
 > Effort moyen pour les tâches courantes, effort élevé pour un bug subtil ou une refonte. Ne montez pas l'effort pour compenser une consigne floue : clarifiez d'abord la demande.
 
-Les anciens modèles sont retirés régulièrement. GPT-5.6 Sol et Terra ont quitté le sélecteur le 2 décembre 2026 ; les conversations qui les utilisent basculent automatiquement à partir du 23 décembre.
+Les anciens modèles sont retirés régulièrement. GPT-5.6 Sol et Terra ont quitté le sélecteur le 2 décembre 2026 ; les conversations qui les utilisent basculent automatiquement à partir du 23 décembre vers GPT-6.2 Sol et GPT-6.1 Terra. Depuis la CLI 0.177.3 (11 décembre 2026), **GPT-6.3 Astra** est le modèle par défaut quand aucun modèle n'est configuré ; il est aussi proposé sur Amazon Bedrock et Google Vertex AI. La 0.178.0 ajoute `/goal` et `/persistent` pour les tâches longues en mode persistant.
 
 ## Les offres
 

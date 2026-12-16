@@ -1,6 +1,6 @@
 - **Environment**: repos (GitHub, GitLab.com; not GHES), install script, full or restricted internet, secrets.
 - **Delegate**: app or web (Work in > Cloud), mobile, `codex --cloud "task"` (0.174.0).
-- **Follow**: `codex cloud list`, `codex resume --cloud`, `codex apply`.
+- **Follow**: app or web, `codex resume --cloud`; scripts: `codex exec --cloud` (0.175.0, `codex cloud` and `codex apply` removed).
 - **PR review**: `@codex review`; `@codex security review`; only P0 and P1.
 - **Automatic**: Codex review settings, push or admin rights.
 - **Rules**: `## Code Review Rules` in AGENTS.md.

@@ -11,7 +11,7 @@ objectives:
   - "Steer the review with AGENTS.md"
 takeaways:
   - "A cloud environment combines repos, an install script, internet access and secrets."
-  - "You delegate from the app, the web or the CLI (codex --cloud, codex cloud)."
+  - "You delegate from the app, the web or the CLI (codex --cloud, codex exec --cloud)."
   - "@codex review on a PR starts a review; only P0 and P1 issues are flagged."
   - "The ## Code Review Rules section of AGENTS.md steers the review."
 ---
@@ -36,12 +36,11 @@ From the app or the web (**Work in > Cloud**), from mobile, or from the terminal
 
 ```bash
 codex --cloud "Bump Jackson and fix the broken tests"
-codex cloud list          # follow tasks
 codex resume --cloud      # resume a cloud task in the terminal
-codex apply               # apply a task's diff locally
+codex exec --cloud "Update the changelog" --json   # from a script or CI
 ```
 
-`codex --cloud` and `codex resume --cloud` shipped with version 0.174.0 (December 4, 2026). In companies, delegation can also go through Slack or Teams if the admin enabled it.
+`codex --cloud` and `codex resume --cloud` shipped with version 0.174.0 (December 4, 2026). Since 0.175.0 (December 9, 2026), `codex exec --cloud` runs a Cloud task from a script and streams the result as JSON; the legacy `codex cloud` and `codex apply` commands were removed. Follow and retrieve tasks from the app, the web or `codex resume --cloud`. In companies, delegation can also go through Slack or Teams if the admin enabled it.
 
 ## Pull request review
 

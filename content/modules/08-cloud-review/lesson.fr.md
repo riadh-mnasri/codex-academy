@@ -11,7 +11,7 @@ objectives:
   - "Régler la revue avec AGENTS.md"
 takeaways:
   - "Un environnement cloud associe des dépôts, un script d'installation, un accès internet et des secrets."
-  - "On délègue depuis l'application, le web ou le CLI (codex --cloud, codex cloud)."
+  - "On délègue depuis l'application, le web ou le CLI (codex --cloud, codex exec --cloud)."
   - "@codex review sur une PR déclenche une revue ; seuls les problèmes P0 et P1 sont signalés."
   - "La section ## Code Review Rules d'AGENTS.md oriente la revue."
 ---
@@ -36,12 +36,11 @@ Depuis l'application ou le web (**Work in > Cloud**), depuis le mobile, ou depui
 
 ```bash
 codex --cloud "Monte la version de Jackson et corrige les tests cassés"
-codex cloud list          # suivre les tâches
 codex resume --cloud      # reprendre une tâche cloud dans le terminal
-codex apply               # appliquer localement le diff d'une tâche
+codex exec --cloud "Mets à jour le changelog" --json   # depuis un script ou la CI
 ```
 
-`codex --cloud` et `codex resume --cloud` sont arrivés avec la version 0.174.0 (4 décembre 2026). En entreprise, la délégation peut aussi passer par Slack ou Teams si l'administrateur l'a activée.
+`codex --cloud` et `codex resume --cloud` sont arrivés avec la version 0.174.0 (4 décembre 2026). Depuis la 0.175.0 (9 décembre 2026), `codex exec --cloud` lance une tâche cloud depuis un script et renvoie le résultat en JSON ; les anciennes commandes `codex cloud` et `codex apply` ont été supprimées. Suivez et récupérez les tâches depuis l'application, le web ou `codex resume --cloud`. En entreprise, la délégation peut aussi passer par Slack ou Teams si l'administrateur l'a activée.
 
 ## La revue de pull request
 

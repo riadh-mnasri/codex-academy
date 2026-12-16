@@ -28,7 +28,7 @@ npm install -g @openai/codex
 # (same command to update, see the CLI page of the docs)
 ```
 
-The script is on the [CLI page](https://learn.chatgpt.com/codex/cli). As with any downloaded script, read it before running it. With npm you can pin a version, for example `npm install -g @openai/codex@0.174.0` (release of December 4, 2026).
+The script is on the [CLI page](https://learn.chatgpt.com/codex/cli). As with any downloaded script, read it before running it. With npm you can pin a version, for example `npm install -g @openai/codex@0.178.0` (release of December 15, 2026).
 
 ## Sign in
 
